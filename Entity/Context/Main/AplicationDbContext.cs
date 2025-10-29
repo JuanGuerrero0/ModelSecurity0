@@ -20,9 +20,6 @@ namespace Entity.Context.Main
         public DbSet<ModuleForm> ModuleForm { get; set; }
         public DbSet<RolFormPermission> RolFormPermission { get; set; }
 
-    
-       
-
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);
@@ -33,7 +30,6 @@ namespace Entity.Context.Main
             modelBuilder.ApplyConfiguration(new PermissionConfig());
             modelBuilder.ApplyConfiguration(new RolConfig());
             modelBuilder.ApplyConfiguration(new RolFormPermissionConfig());
-
 
             modelBuilder.ApplyConfiguration(new PersonConfig());
             modelBuilder.ApplyConfiguration(new UserConfig());
